@@ -91,7 +91,7 @@ Honesty about measurements:
 | `/backup delete <id>` | Delete — **confirmation button** |
 | `/restore <id>` | Verify → stop → safety backup → move old world aside → extract → restart — **confirmation button** |
 
-Backups live in `BACKUP_DIR` (default `E:\minecarft\backups`), outside the world directory. The world is never overwritten in place: the old directory is renamed to `world.pre-restore-<timestamp>` and a safety backup is taken first. Restore aborts if the archive's SHA-256 or tar listing fails.
+Backups live in `BACKUP_DIR` , outside the world directory. The world is never overwritten in place: the old directory is renamed to `world.pre-restore-<timestamp>` and a safety backup is taken first. Restore aborts if the archive's SHA-256 or tar listing fails.
 
 ### Logs / help
 
